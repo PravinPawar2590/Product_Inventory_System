@@ -26,7 +26,7 @@ Output
 
 📊 Efficient product and stock tracking
 
-✅ Reliable and easy integration with frontend systems
+✅ Reliable and easy integration with frontend systems.........
 
 
 

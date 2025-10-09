@@ -12,7 +12,7 @@ public interface ProductMapper {
 
     ProductMapper INSTANCE = Mappers.getMapper(ProductMapper.class);
 
-    // ✅ Explicit mappings to handle name ↔ productName difference
+   // Explicit mappings to handle name ↔ productName difference
     @Mapping(target = "productName", source = "name")
     ProductDto toDto(Product product);
 
